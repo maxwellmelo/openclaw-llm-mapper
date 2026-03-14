@@ -1,0 +1,8 @@
+node_modules/
+dist/
+frontend/dist/
+backend/audit-log.json
+backend/app-config.json
+.env
+.DS_Store
+*.log

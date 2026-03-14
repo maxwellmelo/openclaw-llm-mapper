@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-llm-mapper",
+  "version": "1.0.0",
+  "description": "Visual LLM assignment manager for OpenClaw agents and cron jobs",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && node server.js",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && node server.js",
+    "test": "node test/smoke.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
