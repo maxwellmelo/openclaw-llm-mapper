@@ -18,7 +18,20 @@
 - **Configurable Install Path** — Connect to any OpenClaw installation via the Settings toolbar
 - **Premium Dark UI** — Depth/3D feel, motion effects, glow accents, per-provider color coding
 
-## 📸 Architecture
+## 📸 Screenshots
+
+### Overview — Provider Zones (2-column grid)
+![Overview](screenshots/overview.png)
+
+### Provider Filter — Focus on a single provider
+![Provider Filter](screenshots/provider-filter.png)
+
+### 🦞🧹 Auto Layout — 1-click canvas reorganization
+![Auto Layout](screenshots/auto-layout.png)
+
+---
+
+## 🏗️ Architecture
 
 ```
 ┌─────────────────────────────────────────────────────┐
